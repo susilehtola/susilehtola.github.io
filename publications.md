@@ -12,6 +12,7 @@ permalink: /publications/
 Some preprints of articles currently in review:
 - H. &Aring;str&ouml;m and **S. Lehtola**, Real quantum chemistry with complex orbitals, [arXiv:2606.27160](https://arxiv.org/abs/2606.27160)
 - J. Huhtasalo and **S. Lehtola**, Automatic dual basis sets for self-consistent field calculations, [arXiv:2611.34694](https://arxiv.org/abs/2611.34694)
+- M. Kunnatholy Babu and **S. Lehtola**, Study of nuclear quantum effects in Watson-Crick base pairs, [arXiv:2612.10906](https://arxiv.org/abs/2612.10906)
 
 Here is a list of my peer-reviewed scientific publications in inverse chronological order. Note that the first five (last on the list) are under my ex first name.
 
