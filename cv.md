@@ -51,6 +51,8 @@ Doctor of Philosophy (PhD) in theoretical physics ([PhD thesis here](http://urn.
 Master of Science (MSc) in theoretical physics, University of Helsinki, 2008.
 Majors in theoretical physics and physics, minor in mathematics. Specialization in computational physics.
 
+Fully qualified teacher in Finland with 60 ECTS studies in university pedagogy, 2026.
+
 ### Honors and awards
 + President of computational chemistry section of Finnish Chemical Society, 2018-2019
 + President of computational physics section of Finnish Physical Society, 2019
